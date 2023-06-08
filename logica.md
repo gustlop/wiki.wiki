@@ -337,10 +337,9 @@ Me siento maravillosamente aburrida.
 Aquí se asume un adverbio contradictorio a el adjetivo. Este ejemplo es una FALACIA, ya que no es coherente al expresar su estado anímico, por lo tanto su estructura gramatical es incorrecta.
 
 
- ![imagen ](fala.jpg)
+ 
 
-
-
+![ imagen.|10](https://www.grandespymes.com.ar/wp-content/uploads/2022/05/Falacias-del-Lenguaje..jpg)
 
 
 <!--hithub-->
