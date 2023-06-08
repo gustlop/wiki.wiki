@@ -282,6 +282,7 @@ M = TERMINO
 
 S = SUJETO							
 
+![](https://cdn.slidesharecdn.com/ss_thumbnails/silogismos1-150430162922-conversion-gate02-thumbnail.jpg?w=3840&q=90)
 
 ## **MODO DEL SILOGISMO**
 ``` Se determina por la forma y el orden de proposiciones, una para la premisa mayor, una para la premisa menor y una para la conclusión.
@@ -320,8 +321,8 @@ S = SUJETO
 
 3. Un silogismo de forma estándar valido debe estar distribuido por lo menos en una de las premisas de forma universal, cuando el termino medio es particular en las dos premisas no sirve de enlace en el termino mayor y menor.
 
-![](https://cdn.slidesharecdn.com/ss_thumbnails/silogismos1-150430162922-conversion-gate02-thumbnail.jpg?w=3840&q=90)
 
+![](https://2.bp.blogspot.com/-H2XlslFETvY/W_jJwFAnmyI/AAAAAAAAAF4/wnW_S9bf6yoio63DG18zbqtjnhRfeOxuwCK4BGAYYCw/s1600/que_es_un_silogismo4.jpg)
 
 ## **FALACIAS**
 ___
