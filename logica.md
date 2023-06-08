@@ -112,7 +112,7 @@ y tengo apendicitis, entonces me deben extraer el apéndice
 * Tengo apendicitis  p
 * Entonces me deben extraer el apéndice
 
-![imagen](pyq.png) 
+
 
 
 
@@ -132,7 +132,7 @@ Si tengo apendicitis, entonces me deben extraer el apéndice y no me deben extra
 * No me deben extraer el apéndice ¬ q 
 * Entonces no tengo apendicitis ¬ p 
 
-![imagen ](tollendo.png)
+![](https://image.slidesharecdn.com/logica-130316194713-phpapp02/95/logica-22-638.jpg?cb=1363463329)
 
 
 **MODUS TOLLENDO PONENS (TP)**
@@ -151,7 +151,7 @@ Ejemplo
 
 3. Por tanto, he ido al cine p
 
-![imagen ](ponens.png)
+![](https://image.slidesharecdn.com/logica-130316194713-phpapp02/85/logica-24-320.jpg?cb=1665581874)
 
 
 **SILOGISMO HIPOTÉTICO (SH)**
@@ -167,13 +167,13 @@ Ejemplo
 
 * Si dos rectas son perpendiculares, entonces se intersecan y si dos rectas se intersecan, entonces no son paralelas por lo que concluimos que si dos rectas son perpendiculares, entonces no son paralelas.
 
-1. Si dos rectas son perpendiculares, entonces se intersecan p → q
+1. Si dos rectas son perpendiculares, entonces se intersectan p → q
 
-2. si dos rectas se intersecan, entonces no son paralelas q → ¬ r
+2. si dos rectas se intersectan, entonces no son paralelas q → ¬ r
 
 3. si dos rectas son perpendiculares, entonces no son paralelas p→¬r
 
-![imagen](silogismoH.png)
+![](https://image.slidesharecdn.com/logica-130316194713-phpapp02/85/logica-27-320.jpg?cb=1665581874)
 
 **SILOGISMO DISYUNTIVO (DS)**
 
@@ -196,7 +196,7 @@ Si llueve, entonces las calles se mojan y Si la tierra tiembla,los edificios se 
 * Las calles se mojan o los edificios se caen q V  s
 
 
-![imagen](silodisyuntivo.png)
+![](https://image.slidesharecdn.com/logica-130316194713-phpapp02/85/logica-30-320.jpg?cb=1665581874)
 
 
  ```
@@ -228,7 +228,7 @@ Cada vez que decidimos hacer alguna actividad en nuestro día a día, terminamos
 6. DOCUMENTACION
 7. MANTENIMIENTO
  ```
-![imagen ](metodo.jpg)
+![](https://p.calameoassets.com/190813165344-24169797f6a243afc97476691392467a/p1.jpg)
 
 
 ### **METODOLOGIA PARA EL DISEÑO DE SOFTWARE**
@@ -238,7 +238,7 @@ Es una técnica para diseñar que consiste en tomar el problema en forma inicial
 
   La descomposición del problema original (y de las etapas subsecuentes), puede detenerse cuando los problemas resultantes alcanzan un nivel de detalle que el programador o analista pueden implementar fácilmente.
 
-![imagen ](top.png)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiU11zQErmQ0_Ue56i31RQekGdmeFy2QXwM9hRJ45uvBUoNrpouuc78az3Zo4XOI9EDF8&usqp=CAU)
 
 
 #### **Botton Up**
@@ -246,12 +246,13 @@ Esta técnica consiste en partir de los detalles más precisos del algoritmo com
  Conforme se va alcanzando el desarrollo de módulos más grandes se plantea como objetivo final la resolución global del problema.
  Este método es el inverso del anterior y es recomendable cuando se tiene un modelo a seguir o se cuenta con amplia experiencia en la resolución de problemas semejantes.
 
- ![imagen ](buton.jpg)
+ ![](https://www.actioglobal.com/wp-content/uploads/2014/02/bottomup.jpg)
 
 
 
 #### **Warnier Orr**
 Es una técnica que utiliza una representación semejante a la de cuadros sinópticos para mostrar el funcionamiento y organización de los elementos que conforman el algoritmo.
+
 
 ### **SILOGISMO**
 Los silogismos son un tipo de razonamiento logico que consiste en dos premisas y una conclusion, en donde se infiere una verdad a partir de otras dos verdades previamente establecidas.
@@ -319,7 +320,7 @@ S = SUJETO
 
 3. Un silogismo de forma estándar valido debe estar distribuido por lo menos en una de las premisas de forma universal, cuando el termino medio es particular en las dos premisas no sirve de enlace en el termino mayor y menor.
 
- ![imagen ](silogismo.jpg)
+![](https://cdn.slidesharecdn.com/ss_thumbnails/silogismos1-150430162922-conversion-gate02-thumbnail.jpg?w=3840&q=90)
 
 
 ## **FALACIAS**
